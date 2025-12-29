@@ -1,0 +1,13 @@
+.square {
+    border: black solid 2px;
+    width: 60px;
+    height: 60px;
+    box-sizing: border-box;
+}
+
+#sketchBoard {
+    display: flex;
+    flex-wrap: wrap;
+    width: 960px;
+    height: auto;
+}
